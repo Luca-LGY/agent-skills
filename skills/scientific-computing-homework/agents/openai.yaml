@@ -1,0 +1,4 @@
+interface:
+  display_name: "科学计算法"
+  short_description: "识别科学计算作业的编程要求，提供双语解答、代码和运行输出 PDF"
+  default_prompt: "用 $scientific-computing-homework 处理我上传的科学计算作业。"
