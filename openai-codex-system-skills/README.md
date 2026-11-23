@@ -2,7 +2,7 @@
 
 这里存的是 Codex `0.171.0-alpha.13` 自带的六个系统技能。文件与该版本的 [OpenAI 官方源码](https://github.com/openai/codex/tree/581161ab41e643d942e1e1b5f561034060bf18e3/codex-rs/skills/src/assets/samples) 一致。授权见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
 
-平时用 Codex，优先使用当前版本自带的技能，留这里的副本作备份。用其他 Agent，优先选它自己的同类技能。需要借用这里的工作流程时，可以先查看对应的 `SKILL.md)，再确认目标环境是否提供它要调用的工具。
+平时用 Codex，优先使用当前版本自带的技能，留这里的副本作备份。用其他 Agent，优先选它自己的同类技能。需要借用这里的工作流程时，可以先查看对应的 `SKILL.md`，再确认目标环境是否提供它要调用的工具。
 
 | 技能 | 用途与依赖 |
 | --- | --- |
