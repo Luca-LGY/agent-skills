@@ -1,0 +1,13 @@
+interface:
+  display_name: SolidWorks 中文图解
+  short_description: 把 SolidWorks 题图或作业 PDF 转成逐点击的中文版建模图解
+  default_prompt: 用 $solidworks-pdf-guide，把我上传的 SolidWorks 题目做成中文配图 PDF 指南。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
