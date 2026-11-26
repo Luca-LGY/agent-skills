@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vps-运维"
+  short_description: "Diagnose and maintain existing VPS services"
+  default_prompt: "用 $vps-ops 只读检查我正在运行的 VPS，定位故障并报告。"

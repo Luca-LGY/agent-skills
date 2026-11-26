@@ -14,6 +14,8 @@
 | [Pptx](skills/pptx/) | 读取、创建和编辑 PowerPoint | 按操作选择 Python、Node.js、LibreOffice 等依赖，详见技能说明 |
 | [科学计算法](skills/scientific-computing-homework/) | 核对科学计算作业要求，提供双语解答、代码和运行结果 | 需要编程或导出文件时，使用题面指定的运行和生成环境 |
 | [SolidWorks 中文图解](skills/solidworks-pdf-guide/) | 把 SolidWorks 题图或作业 PDF 做成逐点击的中文建模图解 | 导出 PDF 需要 Python、ReportLab、Pillow、fontTools 和可用的中文字体 |
+| [Vps-搭建](skills/vps-vpn-setup/) | 在新 VPS 复建 VPN 节点，配置域名和 CDN 并完成客户端实测 | 需获授权的 VPS SSH，域名与 CDN 使用相应账号 |
+| [Vps-运维](skills/vps-ops/) | 巡检已有 VPS，排查线路、续期、备份和升级 | 需获授权的主机或服务访问，按任务选择只读或维护 |
 | [Web Design Guidelines](skills/web-design-guidelines/) | 按 Vercel 的 Web 界面准则审查 UI | 需要能读取项目文件和联网获取准则 |
 
 ## OpenAI 系统技能

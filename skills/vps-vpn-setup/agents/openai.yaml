@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vps-搭建"
+  short_description: "Build and verify VPN nodes on a new VPS"
+  default_prompt: "用 $vps-vpn-setup 在我的新 VPS 上复用之前的搭建方案，完成客户端实测。"
