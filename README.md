@@ -18,6 +18,14 @@
 | [Vps-运维](skills/vps-ops/) | 巡检已有 VPS，排查线路、续期、备份和升级 | 需获授权的主机或服务访问，按任务选择只读或维护 |
 | [Web Design Guidelines](skills/web-design-guidelines/) | 按 Vercel 的 Web 界面准则审查 UI | 需要能读取项目文件和联网获取准则 |
 
+## 剪辑准备
+
+本栏汇总正式进入剪辑软件前的素材整理、大硬盘盘点、主线策划与人工审片挑片相关技能，先把上百 GB 原始素材筛成主线与候选池，再交给剪辑工具精剪出片。
+
+| 技能 | 用途 | 运行条件 |
+| --- | --- | --- |
+| [Vlog Clip Picker（审片挑选器）](skills/vlog-clip-picker/) | 对大体积原始素材（含外接硬盘）做安全盘点、LUT 接触表快筛、人声频段检测与主线策划，一键生成带编号预览串烧与本地离线 HTML 视频挑选器 | 需要 Python 3（零第三方依赖）与 FFmpeg/FFprobe；macOS 自动启用 VideoToolbox 硬件加速 |
+
 ## 视频制作技能
 
 本栏汇总编程视频引擎、旅拍/通用动效、BGM 节拍卡点、Freesound 音效选材、口播精剪、剪映草稿导出及云端 GPU 协作等视频制作相关技能（搭配 Editroom MCP、`pyJianYingDraft`、FFmpeg 与 Node.js v22+ 等本地工具按需安装使用）。
